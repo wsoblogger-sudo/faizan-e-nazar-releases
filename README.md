@@ -1,100 +1,172 @@
-# Faizan-e-Nazar — Release Repository
+# Faizan-e-Nazar
 
-Official release and update repository for the **Faizan-e-Nazar Ruqyah Android app**.
+**A Ruqyah and Islamic learning companion for daily recitation, remembrance, and spiritual well-being.**
 
-This repository is intended to distribute app releases and the supporting update information/resources used by the app. It is separate from the Android application's source code.
+Faizan-e-Nazar is an Android application focused on bringing selected Islamic resources together in one accessible place. It is designed to support users in reading Quranic verses, listening to Ruqyah and other Islamic audio, exploring duas and wazaaif, and maintaining a regular routine of worship and remembrance.
 
-## What this repository is for
+> **Note:** Features and content can vary by app version. This repository is the app's release and update channel; it is not the Android source-code repository. Refer to the installed app and the release notes for the features included in a particular version.
 
-- Publish versioned Android APK releases.
-- Keep release notes and download links in one place.
-- Host update metadata and app resources when a release requires them.
-- Provide a stable location for the app to check for published updates.
+## App at a glance
 
-> **Important:** The app can only download and apply updates that its installed update system is configured to recognize. Publishing a file here does not automatically update devices. Confirm that the app's configured metadata URL, file paths, version rules, and integrity checks match the files published in this repository.
+- **Platform:** Android
+- **Application:** Faizan-e-Nazar
+- **Purpose:** Quranic recitation, Ruqyah resources, duas, wazaaif, and Islamic audio
+- **Distribution:** APK releases through GitHub Releases
+- **Updates:** App updates and, where supported by the installed updater, separately delivered content/resource updates
 
-## Releases
+## Main features
 
-Open the [Releases page](../../releases) to view available versions and download assets.
+### Quran and Islamic reading
 
-Each app release should include:
+- Quran reading experience with a focus on comfortable, continuous reading.
+- Offline Quran access for reading without an active internet connection, where included in the installed release.
+- Reading progress support, including resume and navigation by available Quran sections such as Surah, Para, or page.
+- Quran translation resources, including the Urdu translation associated with Mufti Taqi Usmani where provided in the app.
+- Islamic reading material presented in a book-style format where available.
 
-1. A clear version tag (for example, `v2.2.0`).
-2. The APK asset intended for the supported package/application identity.
-3. A concise list of changes and fixes.
-4. Any required compatibility or migration notes.
-5. Checksums (preferably SHA-256) for downloadable files.
+### Ruqyah and audio library
 
-Do not rename an APK after publishing it if the app's update configuration depends on that exact filename or URL.
+- Ruqyah audio for listening to Quranic recitations.
+- Audio content in different durations, depending on the available recording.
+- Playback controls and a compact mini-player to make listening easier while navigating the app.
+- A growing library for Ruqyah, duas, naats, and other Islamic audio content as published in app updates.
 
-## Publishing a new APK release
+### Quranic duas, wazaaif, and protection resources
 
-1. Build and test the APK using the project's authorized signing key.
-2. Confirm the application ID/package name is unchanged.
-3. Increase the version code; set the user-facing version name.
-4. Calculate a SHA-256 checksum for the APK.
-5. Create a GitHub Release with a new version tag.
-6. Upload the APK and add release notes, compatibility details, and checksum.
-7. Verify the published asset can be downloaded and that the in-app update flow can read the release metadata.
+- Collection of duas and Quranic wazaaif.
+- Ruqyah-related Quranic verses and reading material.
+- Hisaar and protection-related recitations and resources.
+- Tawizat and other additional content categories as they are added through supported app updates.
 
-**Signing:** Updates intended to install over an existing app must be signed with the same signing identity as the installed app. Never upload or share private signing keys, keystores, passwords, API tokens, or service-account credentials.
+Content should be read and used with appropriate Islamic guidance. The app is a digital resource and does not replace qualified scholarly, medical, or mental-health advice.
 
-## Resource updates
+### Shagird Portal
 
-If the app uses separately hosted resources (such as audio, PDFs, images, or structured content), publish them using the exact paths and metadata expected by the app's resource-update implementation.
+A dedicated area for the app's Shagird Portal content and personal recitation routines.
 
-Recommended practices:
+- Organized zikr and wazifa sections.
+- Physical tasbih/counting support: users can keep their counts using a physical tasbih rather than relying on a digital tasbih counter.
+- Personal recitation targets and progress organization for the available routines.
+- Structured collections of Quranic wazaaif and durood where included in the release.
 
-- Use stable, descriptive filenames and versioned resource manifests.
-- Keep unchanged resources at the same path so the app does not need to download them again.
-- Publish only new or changed resources where the app's updater supports incremental downloads.
-- Include file size and a SHA-256 checksum in update metadata when supported.
-- Do not remove older resources until compatibility with supported app versions has been checked.
-- Test downloads on a clean install and an existing install before announcing an update.
+### Prayer times and reminders
 
-The exact manifest schema and folder layout must follow the implementation configured in the Android app; this README does not define or replace that schema.
+- Prayer-time information with Karachi, Pakistan as the default location where configured.
+- Location-based timing support when the user grants the relevant device permission.
+- Azan/alarm reminder options where supported by the installed version and device settings.
 
-## Suggested release notes format
+### User experience
+
+- Light and dark appearance options where available.
+- Arabic and Urdu-friendly reading layouts for supported content.
+- Scrollable reading pages and organized content navigation.
+- Audio playback that can remain accessible while moving between app sections.
+
+## Content library
+
+Depending on the app version, the content library may include:
+
+- Quran and Quran translation
+- Ruqyah recitations and Quranic verses
+- Manzil
+- Duas, including Dua-e-Saifi
+- Qasidah Burdah
+- Quranic wazaaif
+- Durood
+- Hisaar and protection recitations
+- Tawizat
+- Naats and Islamic audio
+
+The availability of an individual item depends on the content included in that release. New material may be added over time.
+
+## App updates and downloads
+
+Download the latest published APK from the **[GitHub Releases page](../../releases)**.
+
+Each release should provide:
+- Version number and release date.
+- APK download asset.
+- New features and content added.
+- Improvements and bug fixes.
+- Compatibility notes, if applicable.
+- SHA-256 checksum when provided.
+
+### Updating the app
+
+1. Open the Releases page and select the required version.
+2. Review its release notes and compatibility information.
+3. Download the APK asset.
+4. Install the update using Android's installation flow.
+
+For an update to install over an existing copy of the app, the APK must use the same application ID and be signed with the same signing identity as the installed app. If Android reports a signature or package conflict, do not uninstall the existing app until you understand the effect on locally stored data.
+
+## Separate content and resource updates
+
+Some app content may be delivered separately from the APK, depending on the updater and storage configuration used by that version.
+
+This can include:
+- Audio recordings
+- Images and other media
+- Reading documents and text resources
+- Structured content for duas, wazaaif, Ruqyah, and other sections
+
+Where incremental resource updates are implemented, the updater should download only files that are new or have changed, rather than downloading unchanged resources again. The app's configured manifest format, resource paths, version checks, and integrity validation determine how this works.
+
+**Repository note:** Uploading a resource to GitHub alone does not make it appear in the app. The app must be configured to fetch that resource and understand its metadata and format.
+
+## Release history
+
+See **[Releases](../../releases)** for published versions and their change logs.
+
+When preparing a release, use a clear and consistent version tag, such as `v2.2.0`.
+
+Suggested release-note format:
 
 ```markdown
 ## Faizan-e-Nazar vX.Y.Z
 
-### Added
-- New content or features.
+### New features
+- 
 
-### Improved
-- Performance, usability, or content improvements.
+### New Islamic content
+- 
 
-### Fixed
-- Resolved issues.
+### Improvements
+- 
+
+### Bug fixes
+- 
 
 ### Compatibility
-- Minimum supported app version / Android version, if applicable.
+- 
 
-### Downloads
-- APK: attached to this GitHub Release
+### Downloads and integrity
+- APK: attached to this release
 - SHA-256: <checksum>
 ```
 
-## User data and privacy
+## Privacy, safety, and responsible use
 
-- Do not commit personal user data, private app databases, or user backups.
-- Do not commit secrets, credentials, signing keys, or private configuration files.
-- Review every file before publishing it publicly.
-- Provide only content that you have permission to distribute.
+- Do not publish personal user data, private databases, or user backups.
+- Never commit signing keys, keystores, passwords, API tokens, or service-account credentials.
+- Only publish Islamic texts, translations, recordings, and media that you have permission to distribute.
+- Check Arabic and Urdu text carefully before publishing content updates.
+- Keep release files and resource metadata free of private information.
+- Use the app as an informational and devotional resource; seek qualified help for medical or mental-health concerns.
 
-## Support and issue reports
+## Report an issue
 
-For an issue with installation or updating, include:
+When reporting an installation, playback, content, or update problem, include:
 
-- Installed app version.
+- App version.
 - Android version and device model.
-- A clear description of the issue.
-- Relevant error text or a screenshot, with personal information removed.
+- The screen or feature where the problem occurs.
+- Steps to reproduce the issue.
+- Relevant error message or screenshot, with personal information hidden.
 
-Do not post passwords, verification codes, private keys, or personal data in public issues.
+Please do not include passwords, verification codes, private keys, or sensitive personal information in public reports.
 
 ---
 
 **Faizan-e-Nazar**  
-Ruqyah and Islamic content application  
+*Quran • Ruqyah • Duas • Wazaaif • Islamic Audio*
