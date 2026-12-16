@@ -170,3 +170,19 @@ Please do not include passwords, verification codes, private keys, or sensitive 
 
 **Faizan-e-Nazar**  
 *Quran • Ruqyah • Duas • Wazaaif • Islamic Audio*
+
+---
+
+## Created & Maintained By
+
+**Faizan-e-Nazar** is created, developed, and maintained by **Waqas Sharif**.
+
+Built with dedication to make authentic Islamic resources, Quranic recitations, Ruqyah, duas, wazaaif, and spiritual learning more accessible through technology.
+
+**Founder & Developer:** Waqas Sharif  
+**Project:** Faizan-e-Nazar  
+**Platform:** Android
+
+*Made with dedication, for the benefit of the Ummah.*
+
+© 2027 Waqas Sharif. All rights reserved.
